@@ -1,0 +1,7 @@
+merge_protections:
+  - name: review
+    if: []
+    success_conditions:
+      - "#approved-reviews-by >= 1"
+merge_protections_settings:
+  reporting_method: deployments
